@@ -1,10 +1,10 @@
 [project]
 name = "devassist-mcp-server"
 version = "0.1.0"
-description = "Add your description here"
+description = "An MCP server that lets AI agents like Claude Code work with GitHub issues and pull requests."
 readme = "README.md"
 authors = [
-    { name = "sihina3436", email = "nimnadasihina@gmail.com" }
+        { name = "Sihina Nimnada", email = "nimnadasihina@gmail.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
