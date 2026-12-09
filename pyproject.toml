@@ -11,10 +11,11 @@ dependencies = [
     "httpx>=0.29.0",
     "mcp[cli]>=2.3.0",
     "python-dotenv>=1.2.4",
+    "tzdata>=2026.6",
 ]
 
 [project.scripts]
-devassist-mcp-server = "devassist_mcp_server:main"
+devassist-mcp-server = "devassist_mcp_server.server:main"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]

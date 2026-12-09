@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from devassist-mcp-server!")
+"""DevAssist: an MCP server that gives AI agents GitHub tools."""
